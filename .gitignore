@@ -1,0 +1,6 @@
+git remote add origin https://github.com/mayrammediavilla-cell/friendly-octo-dollop.git
+git branch -M main
+git push -u origin main
+https://app.netdata.cloudgit remote add origin https://github.com/mayrammediavilla-cell/friendly-octo-dollop.git
+git branch -M main
+git push -u origin main
